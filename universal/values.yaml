@@ -168,6 +168,9 @@ remoteProxy:
 #cronJobs:
 #  - name: "update-data"
 #    schedule: "0 * * * *"
+#    ## optional, IANA timezone for the schedule (default: kube-controller-manager timezone, usually UTC)
+#    ## https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/#time-zones
+#    timeZone: "Europe/Belgrade"
 #    command:
 #      - "/bin/sh"
 #      - "-c"
