@@ -8,6 +8,9 @@ metadata:
   namespace: {{ $.Values.nameSpace }}
 spec:
   schedule: {{ .schedule | quote }}
+  {{- with .timeZone }}
+  timeZone: {{ . | quote }}
+  {{- end }}
   concurrencyPolicy: Forbid
   jobTemplate:
     spec:
